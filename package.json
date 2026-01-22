@@ -92,7 +92,7 @@
     "end-of-stream": "^1.4.1",
     "global": "^4.3.2",
     "mkdirp": "^0.5.1",
-    "mocha": "^9.2.0",
+    "mocha": "^11.7.5",
     "mqtt-connection": "^4.0.0",
     "nyc": "^15.0.1",
     "pre-commit": "^1.2.2",
